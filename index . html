@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leisureways | Discover Your Path</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Leisureways</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact" class="btn-small">Join Waitlist</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Find your next escape.</h1>
+        <p>A new way to explore leisure and lifestyle, tailored for you.</p>
+        <a href="#contact" class="btn-large">Get Started</a>
+    </header>
+
+    <section id="features">
+        <div class="card"><h3>Curated Paths</h3><p>Personalized recommendations.</p></div>
+        <div class="card"><h3>Seamless Design</h3><p>Easy to navigate and enjoy.</p></div>
+        <div class="card"><h3>Community</h3><p>Share your journey with others.</p></div>
+    </section>
+
+    <footer id="contact">
+        <p>© 2026 Leisureways. Built over the weekend.</p>
+    </footer>
+</body>
+</html>
